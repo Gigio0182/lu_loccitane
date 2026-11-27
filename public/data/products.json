@@ -4,7 +4,8 @@
     "name": "Produto exemplo 1",
     "description": "Descrição do produto.",
     "price": 49.9,
-    "image": "images/placeholder.svg",
+    "officialPrice": 69.9,
+    "image": "images/423399 - Presente Romã Spray, Geleia Hidratante e Esfoliante.svg",
     "available": true
   },
   {
@@ -12,7 +13,8 @@
     "name": "Produto exemplo 2",
     "description": "Descrição do produto.",
     "price": 79.9,
-    "image": "images/placeholder.svg",
+    "officialPrice": 99.9,
+    "image": "images/423175 - Caixa G Masculina - Até 3 Produtos Grandes.svg",
     "available": true
   },
   {
@@ -20,7 +22,8 @@
     "name": "Produto exemplo 3",
     "description": "Descrição do produto.",
     "price": 25,
-    "image": "images/placeholder.svg",
+    "officialPrice": 49.9,
+    "image": "images/423174 - Caixa G Capim-Limão - Até 3 Produtos Grandes.svg",
     "available": false
   }
 ]

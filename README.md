@@ -9,6 +9,7 @@ Edit `public/data/products.json`. Each product has:
 - `id`: unique text, never reuse it
 - `name`, `description`
 - `price`: number in reais, e.g. `49.9`
+- `officialPrice` (optional): number in reais, shown smaller and struck through beside `price` (e.g. the official site's price). Leave it out to show only `price`.
 - `image`: path under `public/`, e.g. `images/item-1.jpg`
 - `available`: `true` or `false`
 

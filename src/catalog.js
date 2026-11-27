@@ -40,7 +40,18 @@ function createCard(product, onAdd) {
 
   const price = document.createElement("p");
   price.className = "price";
-  price.textContent = formatPrice(product.price);
+
+  const currentPrice = document.createElement("span");
+  currentPrice.className = "price-current";
+  currentPrice.textContent = formatPrice(product.price);
+  price.append(currentPrice);
+
+  if (product.officialPrice != null) {
+    const officialPrice = document.createElement("s");
+    officialPrice.className = "price-official";
+    officialPrice.textContent = formatPrice(product.officialPrice);
+    price.append(officialPrice);
+  }
 
   const button = document.createElement("button");
   button.type = "button";
