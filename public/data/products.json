@@ -5,7 +5,7 @@
     "description": "Descrição do produto.",
     "price": 49.9,
     "officialPrice": 69.9,
-    "image": "images/423399 - Presente Romã Spray, Geleia Hidratante e Esfoliante.svg",
+    "image": "images/423174 - Caixa G Capim-Limão - Até 3 Produtos Grandes.svg",
     "available": true
   },
   {
@@ -23,7 +23,7 @@
     "description": "Descrição do produto.",
     "price": 25,
     "officialPrice": 49.9,
-    "image": "images/423174 - Caixa G Capim-Limão - Até 3 Produtos Grandes.svg",
+    "image": "images/423399 - Presente Romã Spray, Geleia Hidratante e Esfoliante.svg",
     "available": false
   }
 ]
